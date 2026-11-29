@@ -1,9 +1,39 @@
 {
-  "last_collection": "2026-11-28T12:36:01+09:00",
-  "observation_count": 2404,
-  "new_observations": 329,
-  "unique_urls": 532,
+  "last_collection": "2026-11-29T11:42:57+09:00",
+  "observation_count": 2735,
+  "new_observations": 331,
+  "unique_urls": 606,
   "observed_listing_changes": [
+    {
+      "watch_sku": "DH0690-200",
+      "url": "https://store.shopping.yahoo.co.jp/thrift-webshop/u-147-ut15242-11.html",
+      "from_jpy": 19800,
+      "to_jpy": 17820,
+      "change_percent": -10.0,
+      "from_date": "2026-11-28T12:36:01+09:00",
+      "to_date": "2026-11-29T11:42:57+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "HF6061-400",
+      "url": "https://store.shopping.yahoo.co.jp/thrift-webshop/u-147-ut15468-11.html",
+      "from_jpy": 24200,
+      "to_jpy": 21780,
+      "change_percent": -10.0,
+      "from_date": "2026-11-28T12:36:01+09:00",
+      "to_date": "2026-11-29T11:42:57+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "DZ4137-700",
+      "url": "https://store.shopping.yahoo.co.jp/thrift2nd/t146-13-1557.html",
+      "from_jpy": 33000,
+      "to_jpy": 30000,
+      "change_percent": -9.09,
+      "from_date": "2026-11-28T12:36:01+09:00",
+      "to_date": "2026-11-29T11:42:57+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
     {
       "watch_sku": "DJ0950-119",
       "url": "https://store.shopping.yahoo.co.jp/vectorpremium/004-202205040090.html",

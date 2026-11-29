@@ -1,6 +1,6 @@
 {
   "status": "pending_review",
-  "updated_at": "2026-11-28T12:37:36+09:00",
+  "updated_at": "2026-11-29T11:44:36+09:00",
   "candidates": [
     {
       "sku": "410661-01",
@@ -124,39 +124,63 @@
     },
     {
       "sku": "FN6248-001",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 2,
       "sample_name": "【16,000円均一SALE】 NIKE AIR MAX 2 CB '94 ナイキ エア マックス 2 CB '94 海外限定 日本未発売モデル BLACK/WHITE/GYM RED ブラック FN6248-001",
-      "sample_url": "https://store.shopping.yahoo.co.jp/lowtex-plus/fn6248-001.html",
-      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex-plus_fn6248-001",
+      "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/fn6248-001.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_fn6248-001",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
+      "sku": "HJ0513-500",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 2,
+      "sample_name": "ナイキ NIKE Hayley Wilson SB Dunk Low Pro ローカットスニーカー HJ0513-500 バイオレット サイズ：25.",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020860.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020860",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HM0622-002",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 2,
       "sample_name": "【26,000円均一SALE】 NIKE AIR MAX 95 ナイキ エア マックス 95 海外限定 日本未発売 WOLF GREY/PURE PLATINUM/PHOTON DUST/SAFETY ORANGE グレー HM0622-002",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/hm0622-002.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_hm0622-002",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
+      "sku": "HM9236-001",
+      "brand": "Nike",
+      "first_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 2,
+      "sample_name": "【16,000円均一SALE】 NIKE AIR DT MAX 96 ナイキ エア DT マックス 96 海外限定 日本未発売モデル メンズ BLACK/VEGAS GOLD/WHITE ブラック HM9236-001",
+      "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/hm9236-001.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_hm9236-001",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HQ3825-001",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 2,
       "sample_name": "【26,000円均一SALE】 NIKE AIR MAX 95 ナイキ エアマックス 95 海外限定 日本未発売 メンズ BLACK/THUNDER BLUE/COURT BLUE/OBSIDIAN ネイビー HQ3825-001",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/hq3825-001.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_hq3825-001",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "409733-01",
@@ -268,15 +292,15 @@
     },
     {
       "sku": "BQ6817-501",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
       "sample_name": "【値下げ】NIKE SB SB DUNK LOW PRO ローカットスニーカー BQ6817-501 レッドブラム×シトロン サイズ：26 (EC)",
       "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8080000766733.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8080000766733",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "BQ6931-802",
@@ -375,6 +399,18 @@
       "brand": "Nike"
     },
     {
+      "sku": "CU1930-066",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE Air Max 95 Black Pink スニーカー CU1930-066 ブラック×ピンク サイズ：26cm",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8039001774513.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8039001774513",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
       "sku": "CU2804-100",
       "first_seen": "2026-11-14T11:09:47+09:00",
       "last_seen": "2026-11-14T11:09:47+09:00",
@@ -388,15 +424,15 @@
     },
     {
       "sku": "CV1635-002",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
       "sample_name": "【海外限定モデル】NIKE AIR MAX 95【エア マックス 95】BLACK/LT SMOKE GREY-VOLT【RETRO LOGO PACK】CV1635-002  商品情報要確認!",
       "sample_url": "https://store.shopping.yahoo.co.jp/endor/cv1635-002.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/endor_cv1635-002",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "CZ0790-001",
@@ -481,6 +517,18 @@
       "status": "pending_review",
       "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
       "brand": "Nike"
+    },
+    {
+      "sku": "DJ0606-400",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキSB NIKE SB NIKE SB DUNK LOW PRO PRM ローカットスニーカー DJ0606-400 ネイビー×ユニバーシティレッ",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8080000793531.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8080000793531",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "DJ0950-117",
@@ -651,6 +699,30 @@
       "brand": "Nike"
     },
     {
+      "sku": "DV5464-001",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE SB Dunk Low Orange Label ローカットスニーカー DV5464-001 グレー サイズ：25.5",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020952.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020952",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
+      "sku": "DX5549-400",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE Why So Sad?  SB Dunk Low ローカットスニーカー DX5549-400 ブルー サイズ：26",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020808.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020808",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
       "sku": "DZ4523-800",
       "first_seen": "2026-11-14T11:09:47+09:00",
       "last_seen": "2026-11-14T11:09:47+09:00",
@@ -699,16 +771,28 @@
       "brand": "Nike"
     },
     {
+      "sku": "FJ1674-002",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE SB Dunk Low ISO ローカットスニーカー FJ1674-002 グレー サイズ：25.5",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020839.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020839",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
       "sku": "FJ1674-400",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
       "sample_name": "【値下げ】NIKE SB Dunk Low Pro ISO Orange Label Navy Gum ローカットスニーカー FJ1674-400 ネ",
       "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8003001866028.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8003001866028",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "FJ3460-012",
@@ -732,6 +816,18 @@
       "status": "pending_review",
       "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
       "brand": "Nike"
+    },
+    {
+      "sku": "FN6040-400",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE VERDY SB Dunk Low Pro QS ローカットスニーカー FN6040-400 ブルー×グリーン サイズ：25.5",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020846.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020846",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "FQ1180-001",
@@ -771,27 +867,39 @@
     },
     {
       "sku": "FV1920-001",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
       "sample_name": "NIKE ナイキ AIR MAX MUSE エアマックス ミューズ FV1920-001 黒 ブラック シルバー スニーカー シューズ レディース メンズ",
       "sample_url": "https://store.shopping.yahoo.co.jp/golden-state/t08102626.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/golden-state_t08102626",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "FV4710-001",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
       "sample_name": "【海外限定モデル】NIKE AIR MAX 95 JD【エア マックス 95 JD】BLACK/VOLT-ANTHRACITE 【ブラックネオン】FV4710-001 商品情報要確認!",
       "sample_url": "https://store.shopping.yahoo.co.jp/endor/fv4710-001.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/endor_fv4710-001",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
+      "sku": "FV4710-002",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "【海外限定モデル】NIKE AIR MAX 95 【エア マックス 95】BLACK/HYPER CRIMSON-ANTHRACITE 【ハイパークリムゾン】FV4710-002 商品情報要確認!",
+      "sample_url": "https://store.shopping.yahoo.co.jp/endor/fv4710-002.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/endor_fv4710-002",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "FZ4811-001",
@@ -818,15 +926,27 @@
     },
     {
       "sku": "FZ8802-100",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
-      "sample_name": "NIKE ナイキ FZ8802-100 Nicole Hause x Nike ダンク Low Pro SB 'White University Blue' メンズ",
-      "sample_url": "https://store.shopping.yahoo.co.jp/orange-orange/g-fz8802-100.html",
-      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/orange-orange_g-fz8802-100",
+      "sample_name": "ナイキ NIKE Nicole Hause SB Dunk Low Pro ローカットスニーカー FZ8802-100 ホワイト サイズ：25.5",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020822.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020822",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
+      "sku": "FZ8833-400",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "NIKE × The Powerpuff Girls / ナイキ × パワーパフガールズ FZ8833-400 SB DUNK LOW PRO QS PS Bubbles ダンク スニーカー",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kanful/g004070268.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kanful_g004070268",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HF3148-106",
@@ -865,6 +985,18 @@
       "brand": "Nike"
     },
     {
+      "sku": "HF3704-100",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE SB Dunk Low Pro ローカットスニーカー HF3704-100 ホワイト サイズ：25.5",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020945.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020945",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
       "sku": "HF5182-600",
       "first_seen": "2026-11-14T11:09:47+09:00",
       "last_seen": "2026-11-14T11:09:47+09:00",
@@ -899,6 +1031,18 @@
       "status": "pending_review",
       "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
       "brand": "Nike"
+    },
+    {
+      "sku": "HJ4132-100",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE CSEF SB Dunk Low Pro QS  ローカットスニーカー HJ4132-100 ホワイト サイズ：25.5",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020907.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020907",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HJ5958-206",
@@ -949,18 +1093,6 @@
       "brand": "Nike"
     },
     {
-      "sku": "HM9236-001",
-      "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
-      "matching_listings": 1,
-      "sample_name": "【16,000円均一SALE】 NIKE AIR DT MAX 96 ナイキ エア DT マックス 96 海外限定 日本未発売モデル メンズ BLACK/VEGAS GOLD/WHITE ブラック HM9236-001",
-      "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/hm9236-001.html",
-      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_hm9236-001",
-      "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
-    },
-    {
       "sku": "HQ1625-200",
       "first_seen": "2026-11-14T11:09:47+09:00",
       "last_seen": "2026-11-14T11:09:47+09:00",
@@ -974,15 +1106,27 @@
     },
     {
       "sku": "HQ8487-300",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
       "sample_name": "HQ8487-300 Nike SB × Supreme Dunk Low Pro OG QSグリーン",
       "sample_url": "https://store.shopping.yahoo.co.jp/shkuze/hq8487-300.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/shkuze_hq8487-300",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
+      "sku": "HV1664-001",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE Bronx Girls Skate SB Dunk Low Pro ローカットスニーカー HV1664-001 ブラック サイズ：2",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020884.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020884",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HV4091-006",
@@ -1007,6 +1151,18 @@
       "status": "pending_review",
       "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
       "brand": "Nike"
+    },
+    {
+      "sku": "HV6062-002",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "【23,000円均一SALE】 NIKE AIR MAX 95 ナイキ エア マックス 95 海外限定 日本未発売 メンズ COOL GREY/WOLF GREY/PHOTON DUST/SUNDIAL グレー HV6062-002",
+      "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/hv6062-002.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_hv6062-002",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HV8293-100",
@@ -1045,16 +1201,28 @@
       "brand": "Nike"
     },
     {
+      "sku": "IB6208-200",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "ナイキ NIKE Dashawn Jordan SB Dunk Low Copperhead ローカットスニーカー IB6208-200 ブラック サ",
+      "sample_url": "https://store.shopping.yahoo.co.jp/kindal/8004002020877.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/kindal_8004002020877",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
       "sku": "IB6397-001",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
       "sample_name": "NIKE WMNS AIR MAX 95 OG -BLACK PATENT- ナイキ ウィメンズ エア マックス 95 OG 海外限定 日本未発売モデル BLACK/WHITE/SILVER ブラック IB6397-001",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/ib6397-001.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_ib6397-001",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "IF0670-002",
@@ -1106,15 +1274,15 @@
     },
     {
       "sku": "IH5074-010",
+      "brand": "Nike",
       "first_seen": "2026-11-14T11:09:47+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
       "matching_listings": 1,
       "sample_name": "NIKE AIR MAX UPTEMPO 95 -NY vs NY- ナイキ エア マックス アップテンポ 95 海外限定 日本未発売モデル BLACK/WHITE/ORION BLUE/GREEN ブラック IH5074-010",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/ih5074-010.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_ih5074-010",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "IM0465-500",
@@ -1139,6 +1307,18 @@
       "status": "pending_review",
       "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
       "brand": "Nike"
+    },
+    {
+      "sku": "IM6649-700",
+      "brand": "Nike",
+      "first_seen": "2026-11-29T11:44:36+09:00",
+      "last_seen": "2026-11-29T11:44:36+09:00",
+      "matching_listings": 1,
+      "sample_name": "[BLACK FRIDAY SALE] NIKE ナイキ AIR MORE UPTEMPO LOW エア モア アップテンポ IM6649-700 モアテン スニーカー シューズ メンズ レディース",
+      "sample_url": "https://store.shopping.yahoo.co.jp/golden-state/t15102514.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/golden-state_t15102514",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "IM8814-001",
