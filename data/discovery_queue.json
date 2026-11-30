@@ -1,6 +1,6 @@
 {
   "status": "pending_review",
-  "updated_at": "2026-11-29T11:44:36+09:00",
+  "updated_at": "2026-11-30T12:01:15+09:00",
   "candidates": [
     {
       "sku": "410661-01",
@@ -268,15 +268,15 @@
     },
     {
       "sku": "AV5354-611",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "交換無料 NIKE ナイキ 野球 スパイク ポイント ナイキ エア ジョーダン1 レトロ ハイ Air Jordan 1 Retro MCS スタッド 並行輸入 日本未発売 AV5354-611",
       "sample_url": "https://store.shopping.yahoo.co.jp/bbtown/av5354-611.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/bbtown_av5354-611",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "BQ4422-600",
@@ -313,6 +313,18 @@
       "status": "pending_review",
       "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
       "brand": "Nike"
+    },
+    {
+      "sku": "CD6578-006",
+      "brand": "Nike",
+      "first_seen": "2026-11-30T12:01:15+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
+      "matching_listings": 1,
+      "sample_name": "【23,000円均一SALE】 NIKE SB AIR JORDAN 1 RETRO HIGH OG DEFIANT ナイキ エア ジョーダン 1 レトロ ハイ OG LIGHT BONE/CRIMSON TINT/H.PINK cd6578-006",
+      "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/cd6578-006.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_cd6578-006",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "CK0687-001",
@@ -388,15 +400,15 @@
     },
     {
       "sku": "CT8529-063",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "NIKE AIR JORDAN 6 RETRO 【BORDEAUX】 ナイキ エアジョーダン 6 海外限定 日本未発売 BLACK/LIGHT GRAPHITE/DARK GREY/BORDEAUX CT8529-063",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/ct8529-063.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_ct8529-063",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "CU1930-066",
@@ -447,6 +459,18 @@
       "brand": "Nike"
     },
     {
+      "sku": "CZ0858-110",
+      "brand": "Nike",
+      "first_seen": "2026-11-30T12:01:15+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
+      "matching_listings": 1,
+      "sample_name": "【12,000円均一SALE】 NIKE AIR JORDAN 1 RETRO LOW OG GS 【BARONS】 ナイキ エア ジョーダン 1 レトロ ロー OG GS WHITE/BLACK/WOLF GREY CZ0858-110",
+      "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/cz0858-110.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_cz0858-110",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
       "sku": "CZ5127-001",
       "first_seen": "2026-11-13T12:29:19+09:00",
       "last_seen": "2026-11-14T11:09:47+09:00",
@@ -472,27 +496,39 @@
     },
     {
       "sku": "DC0774-101",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "ナイキ NIKE ウィメンズ エアジョーダン1 ロー スニーカー メンズ レディース WMNS AIR JORDAN 1 LOW ブラック 黒 DC0774-101",
       "sample_url": "https://store.shopping.yahoo.co.jp/sneak/nike-dc0774-101.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/sneak_nike-dc0774-101",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
+      "sku": "DC1788-029",
+      "brand": "Nike",
+      "first_seen": "2026-11-30T12:01:15+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
+      "matching_listings": 1,
+      "sample_name": "DC1788-029 ナイキ エアジョーダン1 レトロ ハイ OG CO.JP \"メタリック シルバー\" “TOKYO” ケースなし NIKE 送料無料",
+      "sample_url": "https://store.shopping.yahoo.co.jp/shkuze/dc1788-029.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/shkuze_dc1788-029",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "DC1788-100",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
-      "sample_name": "【23,000円均一SALE】 NIKE AIR JORDAN 1 RETRO HIGH OG CO.JP ナイキ エア ジョーダン 1 レトロ ハイ OG WHITE/MIDNIGHT NAVY/METALLIC SILVER dc1788-100",
+      "sample_name": "【26,000円均一SALE】 NIKE AIR JORDAN 1 RETRO HIGH OG CO.JP ナイキ エア ジョーダン 1 レトロ ハイ OG WHITE/MIDNIGHT NAVY/METALLIC SILVER dc1788-100",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/dc1788-100.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_dc1788-100",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "DD1391-600",
@@ -736,15 +772,15 @@
     },
     {
       "sku": "FD1437-008",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "NIKE AIR JORDAN 1 RETRO HIGH OG GS ナイキ エア ジョーダン 1 レトロ ハイ OG GS レディース BLACK/BLACK/SAIL/STARFISH オレンジ FD1437-008",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/fd1437-008.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_fd1437-008",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "FD8779-100",
@@ -807,15 +843,15 @@
     },
     {
       "sku": "FJ5737-001",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "NIKE WMNS AIR JORDAN 1 BROOKLYN ナイキ ウィメンズ エア ジョーダン 1 ブルックリン レディース BLACK/FLAT PEWTER/BLACK ブラック FJ5737-001",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/fj5737-001.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_fj5737-001",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "FN6040-400",
@@ -950,27 +986,27 @@
     },
     {
       "sku": "HF3148-106",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "ナイキ エアジョーダン 1 ロー SE ホワイト ファイヤーレッド ブラック NIKE AIR JORDAN 1 LOW SE wht/fire red-blk hf3148-106",
       "sample_url": "https://store.shopping.yahoo.co.jp/ltd-online/hf3148-106.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/ltd-online_hf3148-106",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HF3188-106",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-14T11:09:47+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "NIKE AIR JORDAN 1 LOW GS 【PANDA TOE】 ナイキ エア ジョーダン 1 ロー GS 【パンダ トゥ】 海外限定 日本未発売モデル WHITE/BLACK ホワイト HF3188-106",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/hf3188-106.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_hf3188-106",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HF3704-003",
@@ -1130,27 +1166,27 @@
     },
     {
       "sku": "HV4091-006",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
-      "sample_name": "【14,000円均一SALE】 NIKE AIR JORDAN 1 MID SE ナイキ エア ジョーダン 1 ミッド SE メンズ BLACK/WHITE/VARSITY RED レッド HV4091-006",
+      "sample_name": "【12,000円均一SALE】 NIKE AIR JORDAN 1 MID SE ナイキ エア ジョーダン 1 ミッド SE メンズ BLACK/WHITE/VARSITY RED レッド HV4091-006",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/hv4091-006.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_hv4091-006",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HV4091-102",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "【14,000円均一SALE】 NIKE AIR JORDAN 1 MID SE ナイキ エア ジョーダン 1 ミッド SE LIGHT OREWOOD BROWN/MEDIUM OLIVE/SAIL/OFF NOIR ベージュ HV4091-102",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/hv4091-102.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_hv4091-102",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "HV6062-002",
@@ -1249,6 +1285,18 @@
       "brand": "Nike"
     },
     {
+      "sku": "IH0648-141",
+      "brand": "Nike",
+      "first_seen": "2026-11-30T12:01:15+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
+      "matching_listings": 1,
+      "sample_name": "海外限定 NIKE ナイキ AIR JORDAN 1 LOW \" DENIM \" エア ジョーダン 1 ロー ホワイト デニム カジュアル ストリート ブルー 日本未発売 IH0648-141",
+      "sample_url": "https://store.shopping.yahoo.co.jp/nouvelle22/ih0648-141.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/nouvelle22_ih0648-141",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
+    },
+    {
       "sku": "IH1871-800",
       "first_seen": "2026-11-14T11:09:47+09:00",
       "last_seen": "2026-11-14T11:09:47+09:00",
@@ -1295,6 +1343,18 @@
       "status": "pending_review",
       "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
       "brand": "Nike"
+    },
+    {
+      "sku": "IM2176-133",
+      "brand": "Nike",
+      "first_seen": "2026-11-30T12:01:15+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
+      "matching_listings": 1,
+      "sample_name": "NIKE AIR JORDAN SPIZIKE LOW ナイキ エア ジョーダン スパイジーク ロー 海外限定 日本未発売モデル SAIL/VARSITY RED/STORM BLUE ホワイト IM2176-133",
+      "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/im2176-133.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_im2176-133",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "IM6639-600",
@@ -1418,15 +1478,15 @@
     },
     {
       "sku": "IQ5321-121",
+      "brand": "Nike",
       "first_seen": "2026-11-13T12:29:19+09:00",
-      "last_seen": "2026-11-16T10:27:29+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
       "matching_listings": 1,
       "sample_name": "NIKE AIR JORDAN 1 LOW SE -YEAR OF THE HORSE- ナイキ エア ジョーダン 1 ロー SE -イヤー オブ ザ ホース- 海外限定 日本未発売 SAIL ブラウン IQ5321-121",
       "sample_url": "https://store.shopping.yahoo.co.jp/lowtex/iq5321-121.html",
       "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/lowtex_iq5321-121",
       "status": "pending_review",
-      "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
-      "brand": "Nike"
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "IQ5341-100",
@@ -1475,6 +1535,18 @@
       "status": "pending_review",
       "note": "型番文字列の候補。商品が本物のスニーカーか、型番・モデルを要確認。",
       "brand": "Nike"
+    },
+    {
+      "sku": "IR7553-422",
+      "brand": "Nike",
+      "first_seen": "2026-11-30T12:01:15+09:00",
+      "last_seen": "2026-11-30T12:01:15+09:00",
+      "matching_listings": 1,
+      "sample_name": "海外限定 NIKE ナイキ AIR JORDAN 1 LOW \" PINSTRIPE \" エア ジョーダン ワン ロー ストライプ おしゃれ 可愛い ブラウン ベージュ IR7553-422",
+      "sample_url": "https://store.shopping.yahoo.co.jp/nouvelle22/ir7553-422.html",
+      "sample_image_url": "https://item-shopping.c.yimg.jp/i/j/nouvelle22_ir7553-422",
+      "status": "pending_review",
+      "note": "未確認の型番候補。商品種別・型番・サイズ・真贋を要確認。"
     },
     {
       "sku": "JJ7602-100",
