@@ -1,8 +1,8 @@
 {
-  "last_collection": "2026-12-05T12:10:57+09:00",
-  "observation_count": 4685,
-  "new_observations": 332,
-  "unique_urls": 755,
+  "last_collection": "2026-12-06T11:50:00+09:00",
+  "observation_count": 5007,
+  "new_observations": 322,
+  "unique_urls": 763,
   "observed_listing_changes": [
     {
       "watch_sku": "397330-23",
@@ -27,11 +27,11 @@
     {
       "watch_sku": "CT0856-100",
       "url": "https://store.shopping.yahoo.co.jp/rinkan/15379-260307-0291.html",
-      "from_jpy": 39710,
-      "to_jpy": 24970,
-      "change_percent": -37.12,
-      "from_date": "2026-12-04T19:50:47+09:00",
-      "to_date": "2026-12-05T12:10:57+09:00",
+      "from_jpy": 24970,
+      "to_jpy": 39710,
+      "change_percent": 59.03,
+      "from_date": "2026-12-05T12:10:57+09:00",
+      "to_date": "2026-12-06T11:50:00+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -62,16 +62,6 @@
       "change_percent": 23.9,
       "from_date": "2026-11-28T12:36:01+09:00",
       "to_date": "2026-12-04T06:13:52+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "HF6061-400",
-      "url": "https://store.shopping.yahoo.co.jp/kindal/8009002183997.html",
-      "from_jpy": 20460,
-      "to_jpy": 16060,
-      "change_percent": -21.51,
-      "from_date": "2026-12-04T19:50:47+09:00",
-      "to_date": "2026-12-05T12:10:57+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -127,11 +117,21 @@
     {
       "watch_sku": "DZ4137-700",
       "url": "https://store.shopping.yahoo.co.jp/rinkan/55379-260830-0732.html",
-      "from_jpy": 42350,
-      "to_jpy": 37620,
-      "change_percent": -11.17,
-      "from_date": "2026-12-04T19:50:47+09:00",
-      "to_date": "2026-12-05T12:10:57+09:00",
+      "from_jpy": 37620,
+      "to_jpy": 42350,
+      "change_percent": 12.57,
+      "from_date": "2026-12-05T12:10:57+09:00",
+      "to_date": "2026-12-06T11:50:00+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "DJ0950-119",
+      "url": "https://store.shopping.yahoo.co.jp/rinkan/15379-261030-0351.html",
+      "from_jpy": 17050,
+      "to_jpy": 19041,
+      "change_percent": 11.68,
+      "from_date": "2026-12-05T12:10:57+09:00",
+      "to_date": "2026-12-06T11:50:00+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
