@@ -1,19 +1,9 @@
 {
-  "last_collection": "2026-12-10T19:02:14+09:00",
-  "observation_count": 6269,
-  "new_observations": 326,
-  "unique_urls": 824,
+  "last_collection": "2026-12-11T20:12:59+09:00",
+  "observation_count": 6600,
+  "new_observations": 331,
+  "unique_urls": 856,
   "observed_listing_changes": [
-    {
-      "watch_sku": "KH8942",
-      "url": "https://store.shopping.yahoo.co.jp/abc-martnet/7027730001044.html",
-      "from_jpy": 6589,
-      "to_jpy": 10560,
-      "change_percent": 60.27,
-      "from_date": "2026-11-29T11:42:57+09:00",
-      "to_date": "2026-12-05T12:10:57+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
     {
       "watch_sku": "397330-23",
       "url": "https://store.shopping.yahoo.co.jp/zozo/106272024.html",
@@ -55,6 +45,46 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
+      "watch_sku": "KJ3482",
+      "url": "https://store.shopping.yahoo.co.jp/zozo/98180494.html",
+      "from_jpy": 13200,
+      "to_jpy": 9240,
+      "change_percent": -30.0,
+      "from_date": "2026-12-05T12:10:57+09:00",
+      "to_date": "2026-12-11T20:12:59+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "KJ3482",
+      "url": "https://store.shopping.yahoo.co.jp/abc-martnet/6982750001044.html",
+      "from_jpy": 13200,
+      "to_jpy": 9240,
+      "change_percent": -30.0,
+      "from_date": "2026-12-05T12:10:57+09:00",
+      "to_date": "2026-12-11T20:12:59+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "KJ3483",
+      "url": "https://store.shopping.yahoo.co.jp/zozo/98180495.html",
+      "from_jpy": 13200,
+      "to_jpy": 9240,
+      "change_percent": -30.0,
+      "from_date": "2026-12-05T12:10:57+09:00",
+      "to_date": "2026-12-11T20:12:59+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "KJ3483",
+      "url": "https://store.shopping.yahoo.co.jp/abc-martnet/6982760001044.html",
+      "from_jpy": 13200,
+      "to_jpy": 9240,
+      "change_percent": -30.0,
+      "from_date": "2026-12-05T12:10:57+09:00",
+      "to_date": "2026-12-11T20:12:59+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
       "watch_sku": "ML2002R0",
       "url": "https://store.shopping.yahoo.co.jp/zozo/56892404.html",
       "from_jpy": 19800,
@@ -85,16 +115,6 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
-      "watch_sku": "HQ3072-400",
-      "url": "https://store.shopping.yahoo.co.jp/hugall/rc-ityn5luwd01c-cucs.html",
-      "from_jpy": 16500,
-      "to_jpy": 12375,
-      "change_percent": -25.0,
-      "from_date": "2026-12-09T15:14:28+09:00",
-      "to_date": "2026-12-10T19:02:14+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
       "watch_sku": "IF6562",
       "url": "https://store.shopping.yahoo.co.jp/zozo/99173942.html",
       "from_jpy": 12760,
@@ -105,6 +125,16 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
+      "watch_sku": "DR5415-100",
+      "url": "https://store.shopping.yahoo.co.jp/hugall/rc-it3ahp8u6q8e-jlne.html",
+      "from_jpy": 23100,
+      "to_jpy": 17325,
+      "change_percent": -25.0,
+      "from_date": "2026-12-05T12:10:57+09:00",
+      "to_date": "2026-12-11T20:12:59+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
       "watch_sku": "JI3155",
       "url": "https://store.shopping.yahoo.co.jp/zozo/90782597.html",
       "from_jpy": 8789,
@@ -112,36 +142,6 @@
       "change_percent": 23.9,
       "from_date": "2026-11-28T12:36:01+09:00",
       "to_date": "2026-12-04T06:13:52+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "DZ4137-700",
-      "url": "https://store.shopping.yahoo.co.jp/hugall/rc-itweu08cglog-o8po.html",
-      "from_jpy": 37620,
-      "to_jpy": 28820,
-      "change_percent": -23.39,
-      "from_date": "2026-11-19T11:51:50+09:00",
-      "to_date": "2026-12-10T19:02:14+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "WW550AB5",
-      "url": "https://store.shopping.yahoo.co.jp/asbee/310281500055010.html",
-      "from_jpy": 5500,
-      "to_jpy": 6490,
-      "change_percent": 18.0,
-      "from_date": "2026-11-29T11:42:57+09:00",
-      "to_date": "2026-12-05T12:10:57+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "W550788",
-      "url": "https://store.shopping.yahoo.co.jp/asbee/310281510155040.html",
-      "from_jpy": 5500,
-      "to_jpy": 6490,
-      "change_percent": 18.0,
-      "from_date": "2026-11-29T11:42:57+09:00",
-      "to_date": "2026-12-05T12:10:57+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -195,13 +195,13 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
-      "watch_sku": "KK2428",
-      "url": "https://store.shopping.yahoo.co.jp/joyfoot/kk2428.html",
-      "from_jpy": 22800,
-      "to_jpy": 19800,
-      "change_percent": -13.16,
-      "from_date": "2026-12-03T02:05:09+09:00",
-      "to_date": "2026-12-09T15:14:28+09:00",
+      "watch_sku": "DD1391-100",
+      "url": "https://store.shopping.yahoo.co.jp/wine-king/6777100000007000.html",
+      "from_jpy": 16390,
+      "to_jpy": 14190,
+      "change_percent": -13.42,
+      "from_date": "2026-12-10T19:02:14+09:00",
+      "to_date": "2026-12-11T20:12:59+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     }
   ],
