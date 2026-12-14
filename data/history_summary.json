@@ -1,8 +1,8 @@
 {
-  "last_collection": "2026-12-13T18:19:25+09:00",
-  "observation_count": 7245,
-  "new_observations": 317,
-  "unique_urls": 888,
+  "last_collection": "2026-12-14T18:43:46+09:00",
+  "observation_count": 7563,
+  "new_observations": 318,
+  "unique_urls": 898,
   "observed_listing_changes": [
     {
       "watch_sku": "397330-23",
@@ -85,6 +85,16 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
+      "watch_sku": "IE5897",
+      "url": "https://store.shopping.yahoo.co.jp/lowtex/ie5897.html",
+      "from_jpy": 11165,
+      "to_jpy": 14355,
+      "change_percent": 28.57,
+      "from_date": "2026-12-08T16:19:10+09:00",
+      "to_date": "2026-12-14T18:43:46+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
       "watch_sku": "KI3994",
       "url": "https://store.shopping.yahoo.co.jp/zozo/100729056.html",
       "from_jpy": 7700,
@@ -102,16 +112,6 @@
       "change_percent": -25.01,
       "from_date": "2026-12-06T11:50:00+09:00",
       "to_date": "2026-12-12T20:34:04+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "IF6562",
-      "url": "https://store.shopping.yahoo.co.jp/zozo/99173942.html",
-      "from_jpy": 12760,
-      "to_jpy": 15950,
-      "change_percent": 25.0,
-      "from_date": "2026-11-26T12:49:30+09:00",
-      "to_date": "2026-12-08T16:19:10+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -155,6 +155,16 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
+      "watch_sku": "IF6562",
+      "url": "https://store.shopping.yahoo.co.jp/zozo/99173942.html",
+      "from_jpy": 15950,
+      "to_jpy": 12760,
+      "change_percent": -20.0,
+      "from_date": "2026-12-08T16:19:10+09:00",
+      "to_date": "2026-12-14T18:43:46+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
       "watch_sku": "IF4398",
       "url": "https://store.shopping.yahoo.co.jp/zozo/85871263.html",
       "from_jpy": 15950,
@@ -172,16 +182,6 @@
       "change_percent": -20.0,
       "from_date": "2026-12-06T11:50:00+09:00",
       "to_date": "2026-12-12T20:34:04+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "DX5933-900",
-      "url": "https://store.shopping.yahoo.co.jp/ssol-shopping/2334893730125.html",
-      "from_jpy": 11660,
-      "to_jpy": 9460,
-      "change_percent": -18.87,
-      "from_date": "2026-12-12T20:34:04+09:00",
-      "to_date": "2026-12-13T18:19:25+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
