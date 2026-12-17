@@ -1,8 +1,8 @@
 {
-  "last_collection": "2026-12-16T18:38:55+09:00",
-  "observation_count": 8229,
-  "new_observations": 331,
-  "unique_urls": 922,
+  "last_collection": "2026-12-17T10:57:02+09:00",
+  "observation_count": 8563,
+  "new_observations": 334,
+  "unique_urls": 929,
   "observed_listing_changes": [
     {
       "watch_sku": "397330-23",
@@ -32,46 +32,6 @@
       "change_percent": 42.86,
       "from_date": "2026-11-26T12:49:30+09:00",
       "to_date": "2026-12-08T16:19:10+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "KJ3482",
-      "url": "https://store.shopping.yahoo.co.jp/zozo/98180494.html",
-      "from_jpy": 13200,
-      "to_jpy": 9240,
-      "change_percent": -30.0,
-      "from_date": "2026-12-05T12:10:57+09:00",
-      "to_date": "2026-12-11T20:12:59+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "KJ3482",
-      "url": "https://store.shopping.yahoo.co.jp/abc-martnet/6982750001044.html",
-      "from_jpy": 13200,
-      "to_jpy": 9240,
-      "change_percent": -30.0,
-      "from_date": "2026-12-05T12:10:57+09:00",
-      "to_date": "2026-12-11T20:12:59+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "KJ3483",
-      "url": "https://store.shopping.yahoo.co.jp/zozo/98180495.html",
-      "from_jpy": 13200,
-      "to_jpy": 9240,
-      "change_percent": -30.0,
-      "from_date": "2026-12-05T12:10:57+09:00",
-      "to_date": "2026-12-11T20:12:59+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "KJ3483",
-      "url": "https://store.shopping.yahoo.co.jp/abc-martnet/6982760001044.html",
-      "from_jpy": 13200,
-      "to_jpy": 9240,
-      "change_percent": -30.0,
-      "from_date": "2026-12-05T12:10:57+09:00",
-      "to_date": "2026-12-11T20:12:59+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -105,6 +65,16 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
+      "watch_sku": "HF6061-400",
+      "url": "https://store.shopping.yahoo.co.jp/goodsmell/hf6061-400.html",
+      "from_jpy": 105380,
+      "to_jpy": 76450,
+      "change_percent": -27.45,
+      "from_date": "2026-12-16T18:38:55+09:00",
+      "to_date": "2026-12-17T10:57:02+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
       "watch_sku": "DC0774-170",
       "url": "https://store.shopping.yahoo.co.jp/hugall/rc-itzwobb3vnp4-ug6h.html",
       "from_jpy": 6050,
@@ -135,13 +105,23 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
-      "watch_sku": "DR5415-100",
-      "url": "https://store.shopping.yahoo.co.jp/hugall/rc-it3ahp8u6q8e-jlne.html",
-      "from_jpy": 23100,
-      "to_jpy": 17325,
-      "change_percent": -25.0,
-      "from_date": "2026-12-05T12:10:57+09:00",
-      "to_date": "2026-12-11T20:12:59+09:00",
+      "watch_sku": "MW550AB5",
+      "url": "https://store.shopping.yahoo.co.jp/victoriasurfandsnow/10890838801.html",
+      "from_jpy": 7920,
+      "to_jpy": 5990,
+      "change_percent": -24.37,
+      "from_date": "2026-12-11T20:12:59+09:00",
+      "to_date": "2026-12-17T10:57:02+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "MW550AB5",
+      "url": "https://store.shopping.yahoo.co.jp/lbreath/10890838801.html",
+      "from_jpy": 7920,
+      "to_jpy": 5990,
+      "change_percent": -24.37,
+      "from_date": "2026-12-11T20:12:59+09:00",
+      "to_date": "2026-12-17T10:57:02+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -192,6 +172,26 @@
       "change_percent": -18.07,
       "from_date": "2026-12-11T20:12:59+09:00",
       "to_date": "2026-12-12T20:34:04+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "WW550AB5",
+      "url": "https://store.shopping.yahoo.co.jp/lbreath/10890839201.html",
+      "from_jpy": 6990,
+      "to_jpy": 5790,
+      "change_percent": -17.17,
+      "from_date": "2026-12-11T20:12:59+09:00",
+      "to_date": "2026-12-17T10:57:02+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "WW550AB5",
+      "url": "https://store.shopping.yahoo.co.jp/victoriasurfandsnow/10890839201.html",
+      "from_jpy": 6990,
+      "to_jpy": 5790,
+      "change_percent": -17.17,
+      "from_date": "2026-12-11T20:12:59+09:00",
+      "to_date": "2026-12-17T10:57:02+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
