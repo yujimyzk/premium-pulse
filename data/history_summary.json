@@ -1,27 +1,27 @@
 {
-  "last_collection": "2026-12-20T09:12:31+09:00",
-  "observation_count": 9520,
-  "new_observations": 313,
-  "unique_urls": 964,
+  "last_collection": "2026-12-21T09:47:26+09:00",
+  "observation_count": 9848,
+  "new_observations": 328,
+  "unique_urls": 979,
   "observed_listing_changes": [
     {
       "watch_sku": "397330-23",
       "url": "https://store.shopping.yahoo.co.jp/zozo/106272024.html",
-      "from_jpy": 15400,
-      "to_jpy": 6160,
-      "change_percent": -60.0,
-      "from_date": "2026-12-03T02:05:09+09:00",
-      "to_date": "2026-12-09T15:14:28+09:00",
+      "from_jpy": 6160,
+      "to_jpy": 15400,
+      "change_percent": 150.0,
+      "from_date": "2026-12-09T15:14:28+09:00",
+      "to_date": "2026-12-21T09:47:26+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
       "watch_sku": "397330-18",
       "url": "https://store.shopping.yahoo.co.jp/zozo/106272018.html",
-      "from_jpy": 15400,
-      "to_jpy": 6160,
-      "change_percent": -60.0,
-      "from_date": "2026-12-03T02:05:09+09:00",
-      "to_date": "2026-12-09T15:14:28+09:00",
+      "from_jpy": 6160,
+      "to_jpy": 15400,
+      "change_percent": 150.0,
+      "from_date": "2026-12-09T15:14:28+09:00",
+      "to_date": "2026-12-21T09:47:26+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -32,6 +32,16 @@
       "change_percent": 42.86,
       "from_date": "2026-11-26T12:49:30+09:00",
       "to_date": "2026-12-08T16:19:10+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
+      "watch_sku": "HQ8487-001",
+      "url": "https://store.shopping.yahoo.co.jp/goodsmell/hq8487-001.html",
+      "from_jpy": 117040,
+      "to_jpy": 152200,
+      "change_percent": 30.04,
+      "from_date": "2026-12-20T09:12:31+09:00",
+      "to_date": "2026-12-21T09:47:26+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -177,16 +187,6 @@
     {
       "watch_sku": "JR3732",
       "url": "https://store.shopping.yahoo.co.jp/joyfoot/jr3732.html",
-      "from_jpy": 23800,
-      "to_jpy": 19800,
-      "change_percent": -16.81,
-      "from_date": "2026-12-03T02:05:09+09:00",
-      "to_date": "2026-12-09T15:14:28+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "JR3731",
-      "url": "https://store.shopping.yahoo.co.jp/joyfoot/jr3731.html",
       "from_jpy": 23800,
       "to_jpy": 19800,
       "change_percent": -16.81,
