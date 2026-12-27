@@ -1,37 +1,37 @@
 {
-  "last_collection": "2026-12-26T10:52:28+09:00",
-  "observation_count": 11440,
-  "new_observations": 305,
-  "unique_urls": 1027,
+  "last_collection": "2026-12-27T10:03:58+09:00",
+  "observation_count": 11767,
+  "new_observations": 327,
+  "unique_urls": 1045,
   "observed_listing_changes": [
+    {
+      "watch_sku": "HV1668-001",
+      "url": "https://store.shopping.yahoo.co.jp/goodsmell/hv1668-001.html",
+      "from_jpy": 52600,
+      "to_jpy": 87700,
+      "change_percent": 66.73,
+      "from_date": "2026-12-26T10:52:28+09:00",
+      "to_date": "2026-12-27T10:03:58+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
     {
       "watch_sku": "397330-23",
       "url": "https://store.shopping.yahoo.co.jp/zozo/106272024.html",
-      "from_jpy": 6160,
-      "to_jpy": 15400,
-      "change_percent": 150.0,
-      "from_date": "2026-12-09T15:14:28+09:00",
-      "to_date": "2026-12-21T09:47:26+09:00",
+      "from_jpy": 15400,
+      "to_jpy": 5390,
+      "change_percent": -65.0,
+      "from_date": "2026-12-21T09:47:26+09:00",
+      "to_date": "2026-12-27T10:03:58+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
       "watch_sku": "397330-18",
       "url": "https://store.shopping.yahoo.co.jp/zozo/106272018.html",
-      "from_jpy": 6160,
-      "to_jpy": 15400,
-      "change_percent": 150.0,
-      "from_date": "2026-12-09T15:14:28+09:00",
-      "to_date": "2026-12-21T09:47:26+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "DM1602-107",
-      "url": "https://store.shopping.yahoo.co.jp/ssol-shopping/2338804271578.html",
-      "from_jpy": 18260,
+      "from_jpy": 15400,
       "to_jpy": 6160,
-      "change_percent": -66.27,
-      "from_date": "2026-12-25T10:56:45+09:00",
-      "to_date": "2026-12-26T10:52:28+09:00",
+      "change_percent": -60.0,
+      "from_date": "2026-12-21T09:47:26+09:00",
+      "to_date": "2026-12-27T10:03:58+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
@@ -125,6 +125,16 @@
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     },
     {
+      "watch_sku": "HQ8487-001",
+      "url": "https://store.shopping.yahoo.co.jp/goodsmell/hq8487-001.html",
+      "from_jpy": 152000,
+      "to_jpy": 192401,
+      "change_percent": 26.58,
+      "from_date": "2026-12-26T10:52:28+09:00",
+      "to_date": "2026-12-27T10:03:58+09:00",
+      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
+    },
+    {
       "watch_sku": "398846-31",
       "url": "https://store.shopping.yahoo.co.jp/sneaker-bouz/39884631.html",
       "from_jpy": 12320,
@@ -192,16 +202,6 @@
       "change_percent": -20.0,
       "from_date": "2026-12-18T10:02:56+09:00",
       "to_date": "2026-12-24T10:59:59+09:00",
-      "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
-    },
-    {
-      "watch_sku": "1202A164-023",
-      "url": "https://store.shopping.yahoo.co.jp/zozo/95830605.html",
-      "from_jpy": 14300,
-      "to_jpy": 11440,
-      "change_percent": -20.0,
-      "from_date": "2026-12-14T18:43:46+09:00",
-      "to_date": "2026-12-20T09:12:31+09:00",
       "note": "同一URLの出品希望価格の変動。成約や市場全体の変動ではありません。"
     }
   ],
